@@ -2,12 +2,12 @@
 title               : Sherry (Hua-Ying) Hsu
 description         : >-
                       A Marketing Master’s student at Purdue who loves turning data into stories that help brands grow and connect with people. With skills in Python, SQL, and Power BI, I enjoy exploring marketing trends, asking the right questions, and uncovering insights that drive real impact. I previously interned at Applied Materials, where I gained hands-on experience in corporate communications, and I’m eager to keep learning, grow my analytics skills, and bring fresh ideas to a Marketing Analyst internship. For me, it’s about combining curiosity with problem-solving to create strategies that work.
-baseurl             : "/portfolYOU"            # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
+baseurl             : "/sherry-web"            # Change to empty quotes if you are hosting your site at <your-username>.github.io directly
 repository          : yousinix/portfolYOU      # Change to <your-username>/<your-username>.github.io (or remove it if you don't need remote projects)
-#remote_theme        : yousinix/portfolYOU
+remote_theme        : yousinix/portfolYOU
 open_new_tab        : false                    # Opens external URLs in new tab (works for posts, projects and navbar only)
 
-
+url                 : "https://Sherryrookie.github.io"
 ### Plugins ###
 plugins:
   - jemoji
@@ -27,7 +27,7 @@ author:
   image             : https://i.imgur.com/uyDNQnn.jpg
   behance           : your_username
 # dribbble          : your_username
-  email             : username@domain.com
+  email             : sherrycomschool@gmail.com
   facebook          : your_username
   github            : your_username
 # gitlab            : your_username
